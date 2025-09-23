@@ -13,11 +13,11 @@ A modern Flutter app featuring AI-powered chatbot and image generation capabilit
 
 ### 🤖 AI Chatbot Feature
 
-![AI Chatbot Demo](assets/gif/chat.gif)
+<img src="assets/gif/chat.gif" width="200" alt="AI Chatbot Demo">
 
 ### 🎨 AI Image Generation Feature
 
-![AI Image Generation Demo](assets/gif/image.gif)
+<img src="assets/gif/image.gif" width="200" alt="AI Image Generation Demo">
 
 ---
 
